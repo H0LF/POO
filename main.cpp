@@ -1,4 +1,3 @@
-#include "Simulador.h"
 #include "GestorComandos.h"
 #include <iostream>
 #include <string>
