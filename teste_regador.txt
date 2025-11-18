@@ -1,0 +1,8 @@
+jardim 5 5
+compra g
+lferr
+pega 4
+entra cc
+avanca 21
+lferr
+fim

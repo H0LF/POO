@@ -1,0 +1,16 @@
+jardim 8 8
+planta dd x
+planta de r
+planta df c
+planta ee e
+lplantas
+avanca 5
+lplantas
+avanca 1
+lplantas
+compra g
+pega 4
+entra dd
+avanca 10
+lplantas
+fim

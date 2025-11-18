@@ -1,0 +1,51 @@
+# ================================================
+# Teste Completo do Simulador de Jardim
+# ================================================
+
+# 1. Criar jardim
+jardim 10 10
+
+# 2. Jardineiro entra
+entra ee
+
+# 3. Plantar várias plantas
+planta ee c
+planta ef r
+planta fe e
+planta ff x
+
+# 4. Comprar ferramentas
+compra g
+compra a
+compra t
+
+# 5. Ver estado inicial
+lplantas
+lferr
+
+# 6. Avançar alguns instantes
+avanca 5
+
+# 7. Ver evolução
+lplantas
+
+# 8. Mover jardineiro e usar ferramenta
+d
+pega 1
+avanca 3
+
+# 9. Ver solo
+lsolo ef
+
+# 10. Colher uma planta
+colhe fe
+
+# 11. Plantar outra
+planta fe r
+
+# 12. Avançar mais
+avanca 10
+
+# 13. Ver resultado final
+lplantas
+larea

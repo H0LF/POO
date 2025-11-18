@@ -1,0 +1,13 @@
+jardim 5 5
+compra g
+pega 1
+entra cc
+avanca 20
+compra a
+pega 2
+avanca 10
+compra z
+pega 3
+planta cc c
+avanca 10
+fim

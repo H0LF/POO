@@ -6,14 +6,14 @@
 int main() {
     std::cout << "===========================================\n";
     std::cout << "  SIMULADOR DE JARDIM - POO 2025/26\n";
-    std::cout << "  Meta 1: Validacao de Comandos\n";
+    std::cout << "  Trabalho Completo - Meta 2\n";
     std::cout << "===========================================\n\n";
 
     GestorComandos gestor;
     bool continuar = true;
 
-    std::cout << "Digite 'fim' para sair.\n";
-    std::cout << "Digite 'executa <ficheiro>' para executar comandos de um ficheiro.\n\n";
+    std::cout << "Digite 'ajuda' para ver todos os comandos.\n";
+    std::cout << "Digite 'fim' para sair.\n\n";
 
     while (continuar) {
         std::cout << "> ";

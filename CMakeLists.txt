@@ -13,13 +13,14 @@ else()
     add_compile_options(-Wall -Wextra -pedantic)
 endif()
 
-# Ficheiros fonte do projeto (Meta 1)
+# Ficheiros fonte do projeto
 set(SOURCE_FILES
         main.cpp
         GestorComandos.cpp
         Jardim.cpp
         Jardineiro.cpp
-        Ferramenta.cpp)
+        Ferramenta.cpp
+        Planta.cpp)
 # Cria o executável
 add_executable(${PROJECT_NAME} ${SOURCE_FILES})
 

@@ -1,0 +1,14 @@
+jardim 10 10
+planta dd x
+planta de r
+planta ee c
+lplantas
+avanca 5
+lplantas
+compra z
+pega 4
+entra dd
+avanca 1
+lferr
+sai
+fim
