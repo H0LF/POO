@@ -139,7 +139,7 @@ Jardim& Jardim::operator=(Jardim&& outro) noexcept {
     }
     return *this;
 }
-
+//destructor
 Jardim::~Jardim() noexcept {
     if (grelha) {
         for (int i = 0; i < linhas; ++i) {

@@ -16,7 +16,7 @@ class Jardim {
 private:
     int linhas = 0;
     int colunas = 0;
-    Posicao** grelha = nullptr;
+    Posicao** grelha = nullptr;// matriz 2D de posições
     Jardineiro jardineiro;
     int proximoNumSerie = 1;
     int instanteAtual = 0;
